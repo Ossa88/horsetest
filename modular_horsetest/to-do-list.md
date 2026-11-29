@@ -1,13 +1,13 @@
-/*
 TO-DO LIST
 
 Purpose:
+
 - Keep task planning lightweight and easy to follow for anyone in the repo.
 - Make handoffs clear between contributors.
 
-------------------------------------------------------------
-CURRENT TO-DO ITEMS
-------------------------------------------------------------
+---
+
+## CURRENT TO-DO ITEMS
 
 [codeowners] CODEOWNERS file is currently still using TGStation maintainers. Update to reflect current maintainers and contributors.
 [horsematter.dmi] Horsematter: Create missing sprites for horsematter crystal, santa hat, and christmas lights along base.
@@ -17,10 +17,8 @@ CURRENT TO-DO ITEMS
 
 [competition_board.dm] I was told this might not be working, but somehow it was being tested in TramStation map. Need to figure out why, and if it works.
 
-------------------------------------------------------------
-DONE
-------------------------------------------------------------
+---
+
+## DONE
 
 [ ]
-
-*/
