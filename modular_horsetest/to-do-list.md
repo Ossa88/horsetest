@@ -17,6 +17,11 @@ Purpose:
 
 [competition_board.dm] I was told this might not be working, but somehow it was being tested in TramStation map. Need to figure out why, and if it works.
 
+[modular_horsetest/modules/decor/blankets/icons/lefthand.dmi] Requires missing sprites for horse_color blankets.
+[modular_horsetest/modules/decor/blankets/icons/righthand.dmi] Requires missing sprites for horse_color blankets.
+[modular_horsetest/modules/decor/blankets/icons/neck.dmi] Requires missing sprite for horse_color blankets.
+[modular_horsetest/modules/decor/blankets/code/blankets.dm] remove placeholder vars from horse_color blankets when above is corrected.
+
 ---
 
 ## DONE
