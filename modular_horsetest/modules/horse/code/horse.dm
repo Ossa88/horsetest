@@ -53,9 +53,11 @@
 	var/retired = FALSE
 	var/last_aged_round
 	var/datum/stored_horse/holdie_source
+
 /datum/emote/horse
 	mob_type_allowed_typecache = /mob/living/basic/horse
 	mob_type_blacklist_typecache = list()
+
 /datum/emote/horse/whinny
 	key = "whinny"
 	key_third_person = "whinnies"
@@ -63,6 +65,7 @@
 	emote_type = EMOTE_VISIBLE | EMOTE_AUDIBLE
 	vary = TRUE
 	sound = 'sound/mobs/non-humanoids/pony/whinny01.ogg'
+
 /datum/emote/horse/snort
 	key = "snort"
 	key_third_person = "snorts"
@@ -70,6 +73,7 @@
 	emote_type = EMOTE_VISIBLE | EMOTE_AUDIBLE
 	vary = TRUE
 	sound = 'sound/mobs/non-humanoids/pony/snort.ogg'
+
 /mob/living/basic/horse/Initialize(mapload, datum/stored_horse/from_storage = null)
 	. = ..()
 	if(from_storage)
@@ -88,7 +92,7 @@
 		set_random_color_variant()
 	AddElement(/datum/element/pet_bonus, "whinny")
 	AddElement(/datum/element/ai_retaliate)
-  //AddElementTrait(TRAIT_WADDLING, INNATE_TRAIT, /datum/element/waddling)
+	//AddElementTrait(TRAIT_WADDLING, INNATE_TRAIT, /datum/element/waddling)
 	var/static/list/food_types = list(
 		/obj/item/food/grown/apple = 15,
 		/obj/item/food/grown/carrotlike/carrot = 15,
@@ -140,6 +144,7 @@
 	SIGNAL_HANDLER
 	handle_taming_food(food, feeder)
 	handle_supplement_food(food, feeder)
+
 /mob/living/basic/horse/proc/handle_taming_food(atom/food, mob/living/feeder)
 	var/static/list/taming_foods = list(
 		/obj/item/food/grown/apple,
@@ -158,6 +163,7 @@
 	if(tamed_points <= 0)
 		tamed_points = 0
 		complete_taming(tamer)
+
 /mob/living/basic/horse/proc/handle_supplement_food(atom/food, mob/living/feeder)
 	if(!istype(food, /obj/item/food/horse_supplement))
 		return
@@ -310,12 +316,14 @@
 		return COMPONENT_BLOCK_BUCKLE
 	balloon_alert(buckler, "starting to tame...")
 	INVOKE_ASYNC(src, PROC_REF(start_taming_minigame), buckler)
+
 /mob/living/basic/horse/proc/start_taming_minigame(mob/living/rider)
 	if(tamed_points <= 0)
 		return // Already tamed during async
 	var/datum/riding_minigame/minigame = new(src, rider)
 	minigame.required_successes = round(tamed_points / 20) + 5 // Scale with tamed_points
 	minigame.maximum_attempts = minigame.required_successes + 15
+
 /mob/living/basic/horse/befriend(mob/living/befriended)
 	.=..()
 	if(tamed_points <= 0)
@@ -329,6 +337,7 @@
 		complete_taming(befriended)
 	else
 		balloon_alert(befriended, "[tamed_points] taming points left")
+
 /mob/living/basic/horse/proc/complete_taming(mob/living/tamer)
 	tamed_points = 0
 	visible_message(span_boldnotice("[src] is now fully tamed!"))
@@ -337,6 +346,7 @@
 	playsound(src, 'sound/mobs/non-humanoids/pony/whinny01.ogg', 60)
 	my_owner = WEAKREF(tamer)
 	to_chat(tamer, span_notice("[src] now recognizes you as [p_their()] owner!"))
+
 /mob/living/basic/horse/Destroy()
 	UnregisterSignal(src, list(COMSIG_MOVABLE_PREBUCKLE, COMSIG_MOB_ATE))
 	my_owner = null
@@ -375,6 +385,7 @@
 		addtimer(CALLBACK(female_parent, PROC_REF(give_birth)), 10 SECONDS)
 		return TRUE
 	return FALSE
+
 /mob/living/basic/horse/proc/give_birth()
 	if(length(eggs) == 0)
 		return
@@ -420,6 +431,7 @@
 	playsound(src, 'sound/mobs/non-humanoids/pony/whinny01.ogg', 60)
 	eggs = list()
 	SStgui.update_uis(src)
+
 /mob/living/basic/horse/proc/generate_genetics()
 	var/datum/horse_genetics/genetics = new /datum/horse_genetics(src)
 	if(gender == MALE)
@@ -430,6 +442,7 @@
 			sperm += sperm_copy
 	else
 		eggs = list()
+
 /mob/living/basic/horse/proc/can_mate()
 	if(!can_be_used())
 		return FALSE
@@ -440,6 +453,7 @@
 	if(gender == MALE && length(sperm) == 0)
 		generate_genetics() // Generate sperm if needed
 	return TRUE
+
 /mob/living/basic/horse/examine(mob/user)
 	. = ..()
 	. += span_info("This [gender == MALE ? "stallion" : "mare"] is [age] years old and [get_age_description()].")
@@ -465,6 +479,7 @@
 		if(equipped_wraps)
 			. += span_info("- [equipped_wraps]")
 		. += span_notice("Alt-click to remove equipment.")
+
 /mob/living/basic/horse/Topic(href, href_list)
 	. = ..()
 	if(href_list["mate"])
@@ -474,6 +489,7 @@
 				mate_with(partner)
 			else
 				to_chat(usr, span_warning("The horses need to be next to each other!"))
+
 /mob/living/basic/horse/click_alt(mob/user)
 	if(!ishuman(user))
 		return CLICK_ACTION_BLOCKING
@@ -516,6 +532,7 @@
 		return CLICK_ACTION_BLOCKING
 	open_horse_menu(user)
 	return CLICK_ACTION_SUCCESS
+
 /mob/living/basic/horse/proc/open_horse_menu(mob/user)
 	if(my_owner)
 		var/mob/living/owner = my_owner.resolve()
@@ -524,11 +541,13 @@
 			to_chat(user, span_warning("[src] only responds to [owner_display]'s commands!"))
 			return
 	ui_interact(user)
+
 /mob/living/basic/horse/ui_interact(mob/user, datum/tgui/ui)
 	ui = SStgui.try_update_ui(user, src, ui)
 	if(!ui)
 		ui = new(user, src, "HorseMenu")
 		ui.open()
+
 /mob/living/basic/horse/ui_data(mob/user)
 	var/list/data = list()
 	data["name"] = name
