@@ -261,12 +261,12 @@
 	icon_state = "double_checkered_brown"
 	worn_icon_state = "checkered_brown"
 
-/*
 /obj/item/bedsheet/horsetest/double/horse_blue // as of right now, there is no single size for the horse blankets
 	name = "horse blanket"
 	desc = "A soft blue blanket with a majestic horse printed on it."
 	icon_state = "double_horse_blue"
-	inhand_icon_state = "horse_blue"
+	//inhand_icon_state = "horse_blue"
+	inhand_icon_state = "quilted_blue" // placeholder
 	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
 
@@ -274,7 +274,8 @@
 	name = "horse blanket"
 	desc = "A soft pink blanket with a majestic horse printed on it."
 	icon_state = "double_horse_pink"
-	inhand_icon_state = "horse_pink"
+	//inhand_icon_state = "horse_pink"
+	inhand_icon_state = "quilted_magenta" // placeholder
 	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
 
@@ -282,14 +283,13 @@
 	name = "horse blanket"
 	desc = "A soft gold blanket with a majestic horse printed on it."
 	icon_state = "double_horse_gold"
-	inhand_icon_state = "horse_gold"
+	//inhand_icon_state = "horse_gold"
+	inhand_icon_state = "lux_gold" // placeholder
 	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
-*/
 
 // Supply Packs //
 
-/*
 /datum/supply_pack/service/horse_blanket
 	name = "Horse Blanket Crate"
 	desc = "Three double blankets. Perfect for horse lovers."
@@ -300,7 +300,6 @@
 					/obj/item/bedsheet/horsetest/horse_gold/double
 				)
 	crate_type = /obj/structure/closet/crate/glitter/lavender
-*/
 
 /datum/supply_pack/service/luxury_linen_single
 	name = "Linen Crate (Single)"
