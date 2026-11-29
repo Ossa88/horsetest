@@ -261,7 +261,7 @@
 	icon_state = "double_checkered_brown"
 	worn_icon_state = "checkered_brown"
 
-/obj/item/bedsheet/horsetest/double/horse_blue // as of right now, there is no single size for the horse blankets
+/obj/item/bedsheet/horsetest/horse_blue/double // as of right now, there is no single size for the horse blankets
 	name = "horse blanket"
 	desc = "A soft blue blanket with a majestic horse printed on it."
 	icon_state = "double_horse_blue"
@@ -270,7 +270,7 @@
 	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
 
-/obj/item/bedsheet/horsetest/double/horse_pink
+/obj/item/bedsheet/horsetest/horse_pink/double
 	name = "horse blanket"
 	desc = "A soft pink blanket with a majestic horse printed on it."
 	icon_state = "double_horse_pink"
@@ -279,7 +279,7 @@
 	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
 
-/obj/item/bedsheet/horsetest/double/horse_gold
+/obj/item/bedsheet/horsetest/horse_gold/double
 	name = "horse blanket"
 	desc = "A soft gold blanket with a majestic horse printed on it."
 	icon_state = "double_horse_gold"
