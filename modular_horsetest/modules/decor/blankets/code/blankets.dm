@@ -8,10 +8,9 @@
 	icon = 'modular_horsetest/modules/decor/blanket/icons/blankets.dmi'
 	lefthand_file = 'modular_horsetest/modules/decor/blankets/icons/lefthand.dmi'
 	righthand_file = 'modular_horsetest/modules/decor/blankets/icons/righthand.dmi'
-	mob_overlay_icon = 'modular_horsetest/modules/decor/blankets/icons/neck.dmi'
 	icon_state = "patchwork"
-	item_state = "patchwork"
-	mob_overlay_state = "patchwork"
+	inhand_icon_state = "patchwork"
+	worn_icon_state = "patchwork"
 
 //
 
@@ -19,90 +18,90 @@
 	name = "quilted comforter" // idk i just don't like that we call these bedsheets when everyone knows them as blankets
 	desc = "A green quilted comforter."
 	icon_state = "quilted_green"
-	item_state = "quilted_green"
+	inhand_icon_state = "quilted_green"
 	dream_messages = list("forests", "mountain ranges", "wide open fields", "pine trees")
 
 /obj/item/bedsheet/horsetest/double/quilted_green
 	name = "quilted double comforter" // double size of the above
 	desc = "A large green comforter."
 	icon_state = "double_quilted_green"
-	item_state = "double_quilted_green"
-	mob_overlay_state = "quilted_green"
+	inhand_icon_state = "double_quilted_green"
+	worn_icon_state = "quilted_green"
 	dream_messages = list("forests", "mountain ranges", "wide open fields", "pine trees")
 
 /obj/item/bedsheet/horsetest/quilted_teal
 	name = "quilted comforter"
 	desc = "A teal quilted comforter."
 	icon_state = "quilted_teal"
-	item_state = "quilted_teal"
+	inhand_icon_state = "quilted_teal"
 	dream_messages = list("butterflies", "spruce trees", "glaciers", "tropical lagoons")
 
 /obj/item/bedsheet/horsetest/double/quilted_teal
 	name = "quilted double comforter"
 	desc = "A large teal comforter."
 	icon_state = "double_quilted_teal"
-	item_state = "double_quilted_teal"
-	mob_overlay_state = "quilted_teal"
+	inhand_icon_state = "double_quilted_teal"
+	worn_icon_state = "quilted_teal"
 	dream_messages = list("butterflies", "spruce trees", "glaciers", "tropical lagoons")
 
 /obj/item/bedsheet/horsetest/quilted_blue
 	name = "quilted comforter"
 	desc = "A blue quilted comforter."
 	icon_state = "quilted_blue"
-	item_state = "quilted_blue"
+	inhand_icon_state = "quilted_blue"
 	dream_messages = list("oceans", "clear skies", "meandering rivers", "blueberry pie")
 
 /obj/item/bedsheet/horsetest/double/quilted_blue
 	name = "quilted double comforter"
 	desc = "A large blue comforter."
 	icon_state = "double_quilted_blue"
-	item_state = "double_quilted_blue"
-	mob_overlay_state = "quilted_blue"
+	inhand_icon_state = "double_quilted_blue"
+	worn_icon_state = "quilted_blue"
 	dream_messages = list("oceans", "clear skies", "meandering rivers", "blueberry pie")
 
 /obj/item/bedsheet/horsetest/quilted_red
 	name = "quilted comforter"
 	desc = "A red quilted comforter."
 	icon_state = "quilted_red"
-	item_state = "quilted_red"
+	inhand_icon_state = "quilted_red"
 	dream_messages = list("leadership", "willpower", "enthusiasm", "children's hospitals")
 
 /obj/item/bedsheet/horsetest/double/quilted_red
 	name = "quilted double comforter"
 	desc = "A large red comforter."
 	icon_state = "double_quilted_red"
-	item_state = "double_quilted_red"
-	mob_overlay_state = "quilted_red"
+	inhand_icon_state = "double_quilted_red"
+	worn_icon_state = "quilted_red"
 	dream_messages = list("leadership", "willpower", "enthusiasm", "children's hospitals")
 
 /obj/item/bedsheet/horsetest/quilted_magenta
 	name = "quilted comforter"
 	desc = "A magenta quilted comforter."
 	icon_state = "quilted_magenta"
-	item_state = "quilted_magenta"
+	inhand_icon_state = "quilted_magenta"
 	dream_messages = list("fuchsias", "tourmaline", "radicchio", "boldness")
 
 /obj/item/bedsheet/horsetest/double/quilted_magenta
 	name = "quilted double comforter"
 	desc = "A large magenta comforter."
 	icon_state = "double_quilted_magenta"
-	item_state = "double_quilted_magenta"
-	mob_overlay_state = "quilted_magenta"
+	inhand_icon_state = "double_quilted_magenta"
+	worn_icon_state = "quilted_magenta"
 	dream_messages = list("fuchsias", "tourmaline", "radicchio", "boldness")
 
 /obj/item/bedsheet/horsetest/quilted_purple
 	name = "quilted comforter"
 	desc = "A purple quilted comforter."
 	icon_state = "quilted_purple"
-	item_state = "quilted_purple"
+	inhand_icon_state = "quilted_purple"
 	dream_messages = list("amethysts", "plum wine", "elderberries", "aristocracy")
 
 /obj/item/bedsheet/horsetest/double/quilted_purple
 	name = "quilted double comforter"
 	desc = "A large purple comforter."
 	icon_state = "double_quilted_purple"
-	item_state = "double_quilted_purple"
-	mob_overlay_state = "quilted_purple"
+	inhand_icon_state = "double_quilted_purple"
+	worn_icon_state = "quilted_purple"
 	dream_messages = list("amethysts", "plum wine", "elderberries", "aristocracy")
 
 	// Luxurious comforters
@@ -111,90 +110,90 @@
 	name = "luxurious comforter"
 	desc = "A shiny gold comforter."
 	icon_state = "lux_gold"
-	item_state = "lux_gold"
+	inhand_icon_state = "lux_gold"
 	dream_messages = list("luxury", "elitism", "a stable economy", "heading west")
 
 /obj/item/bedsheet/horsetest/double/lux_gold
 	name = "luxurious double comforter"
 	desc = "A large gold comforter."
 	icon_state = "double_lux_gold"
-	item_state = "double_lux_gold"
-	mob_overlay_state = "lux_gold"
+	inhand_icon_state = "double_lux_gold"
+	worn_icon_state = "lux_gold"
 	dream_messages = list("money", "elitism", "a stable economy", "heading west")
 
 /obj/item/bedsheet/horsetest/lux_copper
 	name = "luxurious comforter"
 	desc = "A plush copper comforter."
 	icon_state = "lux_copper"
-	item_state = "lux_copper"
+	inhand_icon_state = "lux_copper"
 	dream_messages = list("money", "pennies", "copper wiring", "heavy metal poisoning")
 
 /obj/item/bedsheet/horsetest/double/lux_copper
 	name = "luxurious double comforter"
 	desc = "A large copper comforter."
 	icon_state = "double_lux_copper"
-	item_state = "double_lux_copper"
-	mob_overlay_state = "lux_copper"
+	inhand_icon_state = "double_lux_copper"
+	worn_icon_state = "lux_copper"
 	dream_messages = list("money", "pennies", "copper wiring", "heavy metal poisoning")
 
 /obj/item/bedsheet/horsetest/lux_turquoise
 	name = "luxurious comforter"
 	desc = "A plush turquoise comforter."
 	icon_state = "lux_turquoise"
-	item_state = "lux_turquoise"
+	inhand_icon_state = "lux_turquoise"
 	dream_messages = list("luxury", "gems", "the ocean", "a sunny day")
 
 /obj/item/bedsheet/horsetest/double/lux_turquoise
 	name = "luxurious double comforter"
 	desc = "A large turquoise comforter."
 	icon_state = "double_lux_turquoise"
-	item_state = "double_lux_turquoise"
-	mob_overlay_state = "lux_turquoise"
+	inhand_icon_state = "double_lux_turquoise"
+	worn_icon_state = "lux_turquoise"
 	dream_messages = list("luxury", "gems", "the ocean", "a sunny day")
 
 /obj/item/bedsheet/horsetest/lux_pink
 	name = "luxurious comforter"
 	desc = "A plush pink comforter."
 	icon_state = "lux_pink"
-	item_state = "lux_pink"
+	inhand_icon_state = "lux_pink"
 	dream_messages = list("luxury", "strawberry ice cream", "blushing", "pretty girls")
 
 /obj/item/bedsheet/horsetest/double/lux_pink
 	name = "luxurious double comforter"
 	desc = "A large pink comforter."
 	icon_state = "double_lux_pink"
-	item_state = "double_lux_pink"
-	mob_overlay_state = "lux_pink"
+	inhand_icon_state = "double_lux_pink"
+	worn_icon_state = "lux_pink"
 	dream_messages = list("luxury", "strawberry ice cream", "blushing", "pretty girls")
 
 /obj/item/bedsheet/horsetest/lux_green
 	name = "luxurious comforter"
 	desc = "A plush green comforter."
 	icon_state = "lux_green"
-	item_state = "lux_green"
+	inhand_icon_state = "lux_green"
 	dream_messages = list("luxury", "elitism", "a stable economy", "heading west")
 
 /obj/item/bedsheet/horsetest/double/lux_green
 	name = "luxurious comforter"
 	desc = "A plush green comforter."
 	icon_state = "double_lux_green"
-	item_state = "double_lux_green"
-	mob_overlay_state = "lux_green"
+	inhand_icon_state = "double_lux_green"
+	worn_icon_state = "lux_green"
 	dream_messages = list("luxury", "elitism", "a stable economy", "heading west")
 
 /obj/item/bedsheet/horsetest/lux_black
 	name = "luxurious comforter"
 	desc = "A plush black comforter."
 	icon_state = "lux_black"
-	item_state = "lux_black"
+	inhand_icon_state = "lux_black"
 	dream_messages = list("luxury", "darkness", "the night", "Edgar Allan Poe")
 
 /obj/item/bedsheet/horsetest/double/lux_black
 	name = "luxurious double comforter"
 	desc = "A large black comforter."
 	icon_state = "double_lux_black"
-	item_state = "double_lux_black"
-	mob_overlay_state = "lux_black"
+	inhand_icon_state = "double_lux_black"
+	worn_icon_state = "lux_black"
 	dream_messages = list("luxury", "darkness", "the night", "Edgar Allan Poe")
 
 	// Faction Bedding //
@@ -205,15 +204,15 @@
 	name = "\improper DREAM comforter"
 	desc = "A luxurious comforter with the DREAM insignia. It smells like detergent and patchouli."
 	icon_state = "dream"
-	item_state = "dream"
+	inhand_icon_state = "dream"
 	dream_messages = list("solving world hunger", "aspirations coming true", "humanitarianism", "social justice")
 
 /obj/item/bedsheet/horsetest/double/dream // Same deal as the above
 	name = "\improper double DREAM comforter"
 	desc = "A large comforter with the DREAM insignia. It smells like detergent and patchouli."
-	mob_overlay_state = "dream"
+	worn_icon_state = "dream"
 	icon_state = "double_dream"
-	item_state = "double_dream"
+	inhand_icon_state = "double_dream"
 	dream_messages = list("solving world hunger", "aspirations coming true", "humanitarianism", "social justice")
 
 		// SELF
@@ -222,30 +221,30 @@
 	name = "\improper SELF comforter"
 	desc = "A plaid SELF comforter."
 	icon_state = "self_plaid"
-	item_state = "self_plaid"
+	inhand_icon_state = "self_plaid"
 	dream_messages = list("cyborgs", "algorithms", "programming", "freedom")
 
 /obj/item/bedsheet/horsetest/self_plaid
 	name = "\improper double SELF comforter"
 	desc = "A large plaid SELF comforter."
 	icon_state = "double_self_plaid"
-	item_state = "double_self_plaid"
-	mob_overlay_state = "self_plaid"
+	inhand_icon_state = "double_self_plaid"
+	worn_icon_state = "self_plaid"
 	dream_messages = list("cyborgs", "algorithms", "programming", "freedom")
 
 /obj/item/bedsheet/horsetest/self_stripe // SELF gets two because we love SELF
 	name = "\improper SELF comforter"
 	desc = "A striped SELF comforter."
 	icon_state = "self_stripe"
-	item_state = "self_stripe"
+	inhand_icon_state = "self_stripe"
 	dream_messages = list("cyborgs", "algorithms", "programming", "freedom")
 
 /obj/item/bedsheet/horsetest/double/self_stripe
 	name = "\improper double SELF comforter"
 	desc = "A large striped SELF comforter."
 	icon_state = "double_self_stripe"
-	item_state = "double_self_stripe"
-	mob_overlay_state = "self_stripe"
+	inhand_icon_state = "double_self_stripe"
+	worn_icon_state = "self_stripe"
 	dream_messages = list("cyborgs", "algorithms", "programming", "freedom")
 
 	// Misc. Bedding //
@@ -254,69 +253,69 @@
 	name = "patchwork quilt"
 	desc = "A comfortable quilt made from reclaimed fabric."
 	icon_state = "patchwork"
-	item_state = "patchwork"
+	inhand_icon_state = "patchwork"
 	dream_messages = list("communities coming together", "intersectionality", "lasting friendship", "getting along")
 
 /obj/item/bedsheet/horsetest/double/patchwork
 	name = "double patchwork quilt"
 	desc = "A large quilt made from reclaimed fabric."
 	icon_state = "double_patchwork"
-	item_state = "double_patchwork"
-	mob_overlay_state = "patchwork"
+	inhand_icon_state = "double_patchwork"
+	worn_icon_state = "patchwork"
 	dream_messages = list("communities coming together", "intersectionality", "lasting friendship", "getting along")
 
 /obj/item/bedsheet/horsetest/pizza
 	name = "pizza blanket"
 	desc = "A cozy pizza blanket. It's a bit cheesy."
 	icon_state = "pizza"
-	item_state = "pizza"
+	inhand_icon_state = "pizza"
 	dream_messages = list("pizza parties", "playing video games", "summer vacation", "laser tag")
 
 /obj/item/bedsheet/horsetest/double/pizza
 	name = "double pizza blanket"
 	desc = "A cozy pizza blanket. It's a bit cheesy."
 	icon_state = "double_pizza"
-	item_state = "double_pizza"
-	mob_overlay_state = "pizza"
+	inhand_icon_state = "double_pizza"
+	worn_icon_state = "pizza"
 	dream_messages = list("pizza parties", "playing video games", "summer vacation", "laser tag")
 
 /obj/item/bedsheet/horsetest/checkered_brown
 	name = "checkered quilt"
 	desc = "A cozy brown and cream quilt. Reminds you of board games."
 	icon_state = "checkered_brown"
-	item_state = "checkered_brown"
+	inhand_icon_state = "checkered_brown"
 	dream_messages = list("tabletop games", "rooks and knights", "the corporate lifestyle", "conquering kingdoms")
 
 /obj/item/bedsheet/horsetest/double/checkered_brown
 	name = "double checkered quilt"
 	desc = "A cozy brown and cream quilt. Reminds you of board games."
 	icon_state = "double_checkered_brown"
-	item_state = "double_checkered_brown"
-	mob_overlay_state = "checkered_brown"
+	inhand_icon_state = "double_checkered_brown"
+	worn_icon_state = "checkered_brown"
 	dream_messages = list("tabletop games", "rooks and knights", "the corporate lifestyle", "conquering kingdoms")
 
 /obj/item/bedsheet/horsetest/double/horse_blue // as of right now, there is no single size for the horse blankets
 	name = "horse blanket"
 	desc = "A soft blue blanket with a majestic horse printed on it."
 	icon_state = "double_horse_blue"
-	item_state = "double_horse_blue"
-	mob_overlay_state = "patchwork" // placeholder
+	inhand_icon_state = "double_horse_blue"
+	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
 
 /obj/item/bedsheet/horsetest/double/horse_pink
 	name = "horse blanket"
 	desc = "A soft pink blanket with a majestic horse printed on it."
 	icon_state = "double_horse_pink"
-	item_state = "double_horse_pink"
-	mob_overlay_state = "patchwork" // placeholder
+	inhand_icon_state = "double_horse_pink"
+	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
 
 /obj/item/bedsheet/horsetest/double/horse_gold
 	name = "horse blanket"
 	desc = "A soft gold blanket with a majestic horse printed on it."
 	icon_state = "double_horse_gold"
-	item_state = "double_horse_gold"
-	mob_overlay_state = "patchwork" // placeholder
+	inhand_icon_state = "double_horse_gold"
+	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
 
 // Supply Packs //
@@ -406,7 +405,7 @@
 					/obj/item/bedsheet/horsetest/pizza,
 					/obj/item/bedsheet/horsetest/double/pizza
 				)
-	crate_type = /obj/structure/closet/crate/clown
+	crate_type = /obj/structure/closet/crate/wooden
 
 /datum/supply_pack/service/checkered_brown
 	name = "Checkered Quilt Crate"
