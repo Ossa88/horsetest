@@ -8,6 +8,7 @@
 	icon = 'modular_horsetest/modules/decor/blankets/icons/blankets.dmi'
 	lefthand_file = 'modular_horsetest/modules/decor/blankets/icons/lefthand.dmi'
 	righthand_file = 'modular_horsetest/modules/decor/blankets/icons/righthand.dmi'
+	worn_icon = 'modular_horsetest/modules/decor/blankets/icons/neck.dmi'
 	icon_state = "patchwork"
 	inhand_icon_state = "patchwork"
 	worn_icon_state = "patchwork"
@@ -21,13 +22,11 @@
 	inhand_icon_state = "quilted_green"
 	dream_messages = list("forests", "mountain ranges", "wide open fields", "pine trees")
 
-/obj/item/bedsheet/horsetest/double/quilted_green
+/obj/item/bedsheet/horsetest/quilted_green/double
 	name = "quilted double comforter" // double size of the above
 	desc = "A large green comforter."
 	icon_state = "double_quilted_green"
-	inhand_icon_state = "double_quilted_green"
 	worn_icon_state = "quilted_green"
-	dream_messages = list("forests", "mountain ranges", "wide open fields", "pine trees")
 
 /obj/item/bedsheet/horsetest/quilted_teal
 	name = "quilted comforter"
@@ -36,13 +35,11 @@
 	inhand_icon_state = "quilted_teal"
 	dream_messages = list("butterflies", "spruce trees", "glaciers", "tropical lagoons")
 
-/obj/item/bedsheet/horsetest/double/quilted_teal
+/obj/item/bedsheet/horsetest/quilted_teal/double
 	name = "quilted double comforter"
 	desc = "A large teal comforter."
 	icon_state = "double_quilted_teal"
-	inhand_icon_state = "double_quilted_teal"
 	worn_icon_state = "quilted_teal"
-	dream_messages = list("butterflies", "spruce trees", "glaciers", "tropical lagoons")
 
 /obj/item/bedsheet/horsetest/quilted_blue
 	name = "quilted comforter"
@@ -51,13 +48,11 @@
 	inhand_icon_state = "quilted_blue"
 	dream_messages = list("oceans", "clear skies", "meandering rivers", "blueberry pie")
 
-/obj/item/bedsheet/horsetest/double/quilted_blue
+/obj/item/bedsheet/horsetest/quilted_blue/double
 	name = "quilted double comforter"
 	desc = "A large blue comforter."
 	icon_state = "double_quilted_blue"
-	inhand_icon_state = "double_quilted_blue"
 	worn_icon_state = "quilted_blue"
-	dream_messages = list("oceans", "clear skies", "meandering rivers", "blueberry pie")
 
 /obj/item/bedsheet/horsetest/quilted_red
 	name = "quilted comforter"
@@ -66,13 +61,11 @@
 	inhand_icon_state = "quilted_red"
 	dream_messages = list("leadership", "willpower", "enthusiasm", "children's hospitals")
 
-/obj/item/bedsheet/horsetest/double/quilted_red
+/obj/item/bedsheet/horsetest/quilted_red/double
 	name = "quilted double comforter"
 	desc = "A large red comforter."
 	icon_state = "double_quilted_red"
-	inhand_icon_state = "double_quilted_red"
 	worn_icon_state = "quilted_red"
-	dream_messages = list("leadership", "willpower", "enthusiasm", "children's hospitals")
 
 /obj/item/bedsheet/horsetest/quilted_magenta
 	name = "quilted comforter"
@@ -81,13 +74,11 @@
 	inhand_icon_state = "quilted_magenta"
 	dream_messages = list("fuchsias", "tourmaline", "radicchio", "boldness")
 
-/obj/item/bedsheet/horsetest/double/quilted_magenta
+/obj/item/bedsheet/horsetest/quilted_magenta/double
 	name = "quilted double comforter"
 	desc = "A large magenta comforter."
 	icon_state = "double_quilted_magenta"
-	inhand_icon_state = "double_quilted_magenta"
 	worn_icon_state = "quilted_magenta"
-	dream_messages = list("fuchsias", "tourmaline", "radicchio", "boldness")
 
 /obj/item/bedsheet/horsetest/quilted_purple
 	name = "quilted comforter"
@@ -96,15 +87,13 @@
 	inhand_icon_state = "quilted_purple"
 	dream_messages = list("amethysts", "plum wine", "elderberries", "aristocracy")
 
-/obj/item/bedsheet/horsetest/double/quilted_purple
+/obj/item/bedsheet/horsetest/quilted_purple/double
 	name = "quilted double comforter"
 	desc = "A large purple comforter."
 	icon_state = "double_quilted_purple"
-	inhand_icon_state = "double_quilted_purple"
 	worn_icon_state = "quilted_purple"
-	dream_messages = list("amethysts", "plum wine", "elderberries", "aristocracy")
 
-	// Luxurious comforters
+// Luxurious comforters
 
 /obj/item/bedsheet/horsetest/lux_gold
 	name = "luxurious comforter"
@@ -113,13 +102,11 @@
 	inhand_icon_state = "lux_gold"
 	dream_messages = list("luxury", "elitism", "a stable economy", "heading west")
 
-/obj/item/bedsheet/horsetest/double/lux_gold
+/obj/item/bedsheet/horsetest/lux_gold/double
 	name = "luxurious double comforter"
 	desc = "A large gold comforter."
 	icon_state = "double_lux_gold"
-	inhand_icon_state = "double_lux_gold"
 	worn_icon_state = "lux_gold"
-	dream_messages = list("money", "elitism", "a stable economy", "heading west")
 
 /obj/item/bedsheet/horsetest/lux_copper
 	name = "luxurious comforter"
@@ -128,13 +115,11 @@
 	inhand_icon_state = "lux_copper"
 	dream_messages = list("money", "pennies", "copper wiring", "heavy metal poisoning")
 
-/obj/item/bedsheet/horsetest/double/lux_copper
+/obj/item/bedsheet/horsetest/lux_copper/double
 	name = "luxurious double comforter"
 	desc = "A large copper comforter."
 	icon_state = "double_lux_copper"
-	inhand_icon_state = "double_lux_copper"
 	worn_icon_state = "lux_copper"
-	dream_messages = list("money", "pennies", "copper wiring", "heavy metal poisoning")
 
 /obj/item/bedsheet/horsetest/lux_turquoise
 	name = "luxurious comforter"
@@ -143,13 +128,11 @@
 	inhand_icon_state = "lux_turquoise"
 	dream_messages = list("luxury", "gems", "the ocean", "a sunny day")
 
-/obj/item/bedsheet/horsetest/double/lux_turquoise
+/obj/item/bedsheet/horsetest/lux_turquoise/double
 	name = "luxurious double comforter"
 	desc = "A large turquoise comforter."
 	icon_state = "double_lux_turquoise"
-	inhand_icon_state = "double_lux_turquoise"
 	worn_icon_state = "lux_turquoise"
-	dream_messages = list("luxury", "gems", "the ocean", "a sunny day")
 
 /obj/item/bedsheet/horsetest/lux_pink
 	name = "luxurious comforter"
@@ -158,13 +141,11 @@
 	inhand_icon_state = "lux_pink"
 	dream_messages = list("luxury", "strawberry ice cream", "blushing", "pretty girls")
 
-/obj/item/bedsheet/horsetest/double/lux_pink
+/obj/item/bedsheet/horsetest/lux_pink/double
 	name = "luxurious double comforter"
 	desc = "A large pink comforter."
 	icon_state = "double_lux_pink"
-	inhand_icon_state = "double_lux_pink"
 	worn_icon_state = "lux_pink"
-	dream_messages = list("luxury", "strawberry ice cream", "blushing", "pretty girls")
 
 /obj/item/bedsheet/horsetest/lux_green
 	name = "luxurious comforter"
@@ -173,13 +154,11 @@
 	inhand_icon_state = "lux_green"
 	dream_messages = list("luxury", "elitism", "a stable economy", "heading west")
 
-/obj/item/bedsheet/horsetest/double/lux_green
+/obj/item/bedsheet/horsetest/lux_green/double
 	name = "luxurious comforter"
 	desc = "A plush green comforter."
 	icon_state = "double_lux_green"
-	inhand_icon_state = "double_lux_green"
 	worn_icon_state = "lux_green"
-	dream_messages = list("luxury", "elitism", "a stable economy", "heading west")
 
 /obj/item/bedsheet/horsetest/lux_black
 	name = "luxurious comforter"
@@ -188,13 +167,11 @@
 	inhand_icon_state = "lux_black"
 	dream_messages = list("luxury", "darkness", "the night", "Edgar Allan Poe")
 
-/obj/item/bedsheet/horsetest/double/lux_black
+/obj/item/bedsheet/horsetest/lux_black/double
 	name = "luxurious double comforter"
 	desc = "A large black comforter."
 	icon_state = "double_lux_black"
-	inhand_icon_state = "double_lux_black"
 	worn_icon_state = "lux_black"
-	dream_messages = list("luxury", "darkness", "the night", "Edgar Allan Poe")
 
 	// Faction Bedding //
 
@@ -207,13 +184,11 @@
 	inhand_icon_state = "dream"
 	dream_messages = list("solving world hunger", "aspirations coming true", "humanitarianism", "social justice")
 
-/obj/item/bedsheet/horsetest/double/dream // Same deal as the above
+/obj/item/bedsheet/horsetest/dream/double // Same deal as the above
 	name = "\improper double DREAM comforter"
 	desc = "A large comforter with the DREAM insignia. It smells like detergent and patchouli."
 	worn_icon_state = "dream"
 	icon_state = "double_dream"
-	inhand_icon_state = "double_dream"
-	dream_messages = list("solving world hunger", "aspirations coming true", "humanitarianism", "social justice")
 
 		// SELF
 
@@ -239,13 +214,11 @@
 	inhand_icon_state = "self_stripe"
 	dream_messages = list("cyborgs", "algorithms", "programming", "freedom")
 
-/obj/item/bedsheet/horsetest/double/self_stripe
+/obj/item/bedsheet/horsetest/self_stripe/double
 	name = "\improper double SELF comforter"
 	desc = "A large striped SELF comforter."
 	icon_state = "double_self_stripe"
-	inhand_icon_state = "double_self_stripe"
 	worn_icon_state = "self_stripe"
-	dream_messages = list("cyborgs", "algorithms", "programming", "freedom")
 
 	// Misc. Bedding //
 
@@ -256,13 +229,11 @@
 	inhand_icon_state = "patchwork"
 	dream_messages = list("communities coming together", "intersectionality", "lasting friendship", "getting along")
 
-/obj/item/bedsheet/horsetest/double/patchwork
+/obj/item/bedsheet/horsetest/patchwork/double
 	name = "double patchwork quilt"
 	desc = "A large quilt made from reclaimed fabric."
 	icon_state = "double_patchwork"
-	inhand_icon_state = "double_patchwork"
 	worn_icon_state = "patchwork"
-	dream_messages = list("communities coming together", "intersectionality", "lasting friendship", "getting along")
 
 /obj/item/bedsheet/horsetest/pizza
 	name = "pizza blanket"
@@ -271,13 +242,11 @@
 	inhand_icon_state = "pizza"
 	dream_messages = list("pizza parties", "playing video games", "summer vacation", "laser tag")
 
-/obj/item/bedsheet/horsetest/double/pizza
+/obj/item/bedsheet/horsetest/pizza/double
 	name = "double pizza blanket"
 	desc = "A cozy pizza blanket. It's a bit cheesy."
 	icon_state = "double_pizza"
-	inhand_icon_state = "double_pizza"
 	worn_icon_state = "pizza"
-	dream_messages = list("pizza parties", "playing video games", "summer vacation", "laser tag")
 
 /obj/item/bedsheet/horsetest/checkered_brown
 	name = "checkered quilt"
@@ -286,19 +255,18 @@
 	inhand_icon_state = "checkered_brown"
 	dream_messages = list("tabletop games", "rooks and knights", "the corporate lifestyle", "conquering kingdoms")
 
-/obj/item/bedsheet/horsetest/double/checkered_brown
+/obj/item/bedsheet/horsetest/checkered_brown/double
 	name = "double checkered quilt"
 	desc = "A cozy brown and cream quilt. Reminds you of board games."
 	icon_state = "double_checkered_brown"
-	inhand_icon_state = "double_checkered_brown"
 	worn_icon_state = "checkered_brown"
-	dream_messages = list("tabletop games", "rooks and knights", "the corporate lifestyle", "conquering kingdoms")
 
+/*
 /obj/item/bedsheet/horsetest/double/horse_blue // as of right now, there is no single size for the horse blankets
 	name = "horse blanket"
 	desc = "A soft blue blanket with a majestic horse printed on it."
 	icon_state = "double_horse_blue"
-	inhand_icon_state = "double_horse_blue"
+	inhand_icon_state = "horse_blue"
 	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
 
@@ -306,7 +274,7 @@
 	name = "horse blanket"
 	desc = "A soft pink blanket with a majestic horse printed on it."
 	icon_state = "double_horse_pink"
-	inhand_icon_state = "double_horse_pink"
+	inhand_icon_state = "horse_pink"
 	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
 
@@ -314,22 +282,25 @@
 	name = "horse blanket"
 	desc = "A soft gold blanket with a majestic horse printed on it."
 	icon_state = "double_horse_gold"
-	inhand_icon_state = "double_horse_gold"
+	inhand_icon_state = "horse_gold"
 	worn_icon_state = "patchwork" // placeholder
 	dream_messages = list("free spirits", "the Wild West", "vaqueros", "living off the land")
+*/
 
 // Supply Packs //
 
+/*
 /datum/supply_pack/service/horse_blanket
 	name = "Horse Blanket Crate"
 	desc = "Three double blankets. Perfect for horse lovers."
 	cost = 300
 	contains = list(
-					/obj/item/bedsheet/horsetest/double/horse_blue,
-					/obj/item/bedsheet/horsetest/double/horse_pink,
-					/obj/item/bedsheet/horsetest/double/horse_gold
+					/obj/item/bedsheet/horsetest/horse_blue/double,
+					/obj/item/bedsheet/horsetest/horse_pink/double,
+					/obj/item/bedsheet/horsetest/horse_gold/double
 				)
 	crate_type = /obj/structure/closet/crate/glitter/lavender
+*/
 
 /datum/supply_pack/service/luxury_linen_single
 	name = "Linen Crate (Single)"
@@ -350,12 +321,12 @@
 	desc = "Six quilted comforters in a variety of colors. Double sized."
 	cost = 600
 	contains = list(
-					/obj/item/bedsheet/horsetest/double/quilted_green,
-					/obj/item/bedsheet/horsetest/double/quilted_teal,
-					/obj/item/bedsheet/horsetest/double/quilted_blue,
-					/obj/item/bedsheet/horsetest/double/quilted_red,
-					/obj/item/bedsheet/horsetest/double/quilted_magenta,
-					/obj/item/bedsheet/horsetest/double/quilted_purple
+					/obj/item/bedsheet/horsetest/quilted_green/double,
+					/obj/item/bedsheet/horsetest/quilted_teal/double,
+					/obj/item/bedsheet/horsetest/quilted_blue/double,
+					/obj/item/bedsheet/horsetest/quilted_red/double,
+					/obj/item/bedsheet/horsetest/quilted_magenta/double,
+					/obj/item/bedsheet/horsetest/quilted_purple/double
 				)
 	crate_type = /obj/structure/closet/crate/wooden
 
@@ -378,12 +349,12 @@
 	desc = "Six luxurious comforters so your crew can sleep in style. Double sized."
 	cost = 1200
 	contains = list(
-					/obj/item/bedsheet/horsetest/double/lux_gold,
-					/obj/item/bedsheet/horsetest/double/lux_copper,
-					/obj/item/bedsheet/horsetest/double/lux_turquoise,
-					/obj/item/bedsheet/horsetest/double/lux_pink,
-					/obj/item/bedsheet/horsetest/double/lux_green,
-					/obj/item/bedsheet/horsetest/double/lux_black,
+					/obj/item/bedsheet/horsetest/lux_gold/double,
+					/obj/item/bedsheet/horsetest/lux_copper/double,
+					/obj/item/bedsheet/horsetest/lux_turquoise/double,
+					/obj/item/bedsheet/horsetest/lux_pink/double,
+					/obj/item/bedsheet/horsetest/lux_green/double,
+					/obj/item/bedsheet/horsetest/lux_black/double,
 				)
 	crate_type = /obj/structure/closet/crate/wooden
 
@@ -393,7 +364,7 @@
 	cost = 150
 	contains = list(
 					/obj/item/bedsheet/horsetest/patchwork,
-					/obj/item/bedsheet/horsetest/double/patchwork
+					/obj/item/bedsheet/horsetest/patchwork/double
 				)
 	crate_type = /obj/structure/closet/crate/wooden
 
@@ -403,7 +374,7 @@
 	cost = 150
 	contains = list(
 					/obj/item/bedsheet/horsetest/pizza,
-					/obj/item/bedsheet/horsetest/double/pizza
+					/obj/item/bedsheet/horsetest/pizza/double
 				)
 	crate_type = /obj/structure/closet/crate/wooden
 
@@ -413,6 +384,6 @@
 	cost = 150
 	contains = list(
 					/obj/item/bedsheet/horsetest/checkered_brown,
-					/obj/item/bedsheet/horsetest/double/checkered_brown
+					/obj/item/bedsheet/horsetest/checkered_brown/double
 				)
 	crate_type = /obj/structure/closet/crate/wooden
