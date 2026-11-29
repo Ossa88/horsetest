@@ -527,7 +527,7 @@ GLOBAL_DATUM(main_supermatter_engine, /obj/machinery/power/supermatter_crystal)
 		. += delamination_strategy.overlays(src)
 	if(holiday_lights)
 		if(istype(src, /obj/machinery/power/supermatter_crystal/shard))
-			icon = 'icons/obj/machines/engine/supermatter.dmi'
+			icon = 'icons/obj/machines/engine/supermatter.dmi' //HORSETEST Addition - should ensure shards use correct holiday lights icon file.
 			. += mutable_appearance(icon, "holiday_lights_shard")
 			. += emissive_appearance(icon, "holiday_lights_shard_e", src, alpha = src.alpha)
 		else

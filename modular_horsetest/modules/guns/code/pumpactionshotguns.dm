@@ -3,18 +3,18 @@
 	obj_flags = UNIQUE_RENAME
 	slot_flags = ITEM_SLOT_BACK
 
-	// All of this is temp so that we can get passing tests
-
-	// I wonder if this will actually work
+	// This base item is not meant to be spawned directly, so it doesn't have an icon state.
+	// The child items will require their own icon states.
 	icon_state = null
 
-	//worn_icon = null //update when new custom icon is created for these items
+	// This is the icon state when the gun is worn on the back.
+	// Update when new custom icon is created for these items
+	// worn_icon = null
 	worn_icon_state = null
 
 /obj/item/gun/ballistic/shotgun/horsetest/stakeout
 	name = "\improper Stakeout Shotgun"
 	desc = "A compact pump-action shotgun with a pistol grip and no stock. Easy to carry, awkward to aim."
-	mob
 	icon_state = "stakeout"
 	accepted_magazine_type = /obj/item/ammo_box/magazine/internal/shot/horsetest/stakeout
 	weapon_weight = WEAPON_MEDIUM

@@ -18,9 +18,11 @@
 	base_icon_state = "hm"
 	icon_state = "hm"
 
-	light_mask_icon = "hm-glow" // This is a temp solution to fix the missing sprites until the proper sprite is created.
+	// This is a temp solution to fix the missing sprites until the proper sprite is created.
+	light_mask_icon = "hm-glow"
 
 /obj/machinery/power/supermatter_crystal/shard
+	// Revert icon back to stock
 	icon = 'icons/obj/machines/engine/supermatter.dmi'
 
 /obj/machinery/power/supermatter_crystal/small
