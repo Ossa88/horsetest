@@ -5,7 +5,7 @@
 /obj/item/bedsheet/horsetest
 	name = "girlfriend quilt"
 	desc = "A comfortable quilt. I think someone's girlfriend made this."
-	icon = 'modular_horsetest/modules/decor/blanket/icons/blankets.dmi'
+	icon = 'modular_horsetest/modules/decor/blankets/icons/blankets.dmi'
 	lefthand_file = 'modular_horsetest/modules/decor/blankets/icons/lefthand.dmi'
 	righthand_file = 'modular_horsetest/modules/decor/blankets/icons/righthand.dmi'
 	icon_state = "patchwork"
