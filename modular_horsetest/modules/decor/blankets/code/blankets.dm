@@ -199,11 +199,11 @@
 	inhand_icon_state = "self_plaid"
 	dream_messages = list("cyborgs", "algorithms", "programming", "freedom")
 
-/obj/item/bedsheet/horsetest/self_plaid
+/obj/item/bedsheet/horsetest/self_plaid/double
 	name = "\improper double SELF comforter"
 	desc = "A large plaid SELF comforter."
 	icon_state = "double_self_plaid"
-	inhand_icon_state = "double_self_plaid"
+	inhand_icon_state = "self_plaid"
 	worn_icon_state = "self_plaid"
 	dream_messages = list("cyborgs", "algorithms", "programming", "freedom")
 
@@ -217,7 +217,7 @@
 /obj/item/bedsheet/horsetest/self_stripe/double
 	name = "\improper double SELF comforter"
 	desc = "A large striped SELF comforter."
-	icon_state = "self_stripe"
+	icon_state = "double_self_stripe"
 	worn_icon_state = "self_stripe"
 
 	// Misc. Bedding //
