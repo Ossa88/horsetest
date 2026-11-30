@@ -203,7 +203,6 @@
 	name = "\improper double SELF comforter"
 	desc = "A large plaid SELF comforter."
 	icon_state = "double_self_plaid"
-	inhand_icon_state = "self_plaid"
 	worn_icon_state = "self_plaid"
 	dream_messages = list("cyborgs", "algorithms", "programming", "freedom")
 
