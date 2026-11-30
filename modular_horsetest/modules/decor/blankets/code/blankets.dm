@@ -217,7 +217,7 @@
 /obj/item/bedsheet/horsetest/self_stripe/double
 	name = "\improper double SELF comforter"
 	desc = "A large striped SELF comforter."
-	icon_state = "double_self_stripe"
+	icon_state = "self_stripe"
 	worn_icon_state = "self_stripe"
 
 	// Misc. Bedding //
